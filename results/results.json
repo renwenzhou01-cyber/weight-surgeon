@@ -1,0 +1,91 @@
+{
+  "B_zero_eval_analytic": {
+    "evaluations": 0,
+    "train_acc": 1.0,
+    "val_acc": 0.875
+  },
+  "A_broken_before": {
+    "train_acc": 0.75,
+    "val_acc": 0.75
+  },
+  "A_sparse_repair_budget300": {
+    "evaluations_used": 54,
+    "budget": 300,
+    "weights_edited": 11,
+    "total_params": 13,
+    "templates_proposed": 10,
+    "train_mse": 0.000306,
+    "train_acc": 1.0,
+    "val_acc": 0.9375
+  },
+  "A_random_mutation_budget300": {
+    "evaluations_used": 300,
+    "train_mse": 8e-06,
+    "train_acc": 1.0,
+    "val_acc": 0.8125
+  },
+  "A_json_roundtrip_val_acc": 0.9375,
+  "C_grow_hidden": {
+    "sizes_before": [
+      2,
+      3,
+      1
+    ],
+    "sizes_after": [
+      2,
+      4,
+      1
+    ],
+    "max_output_diff": 0.0
+  },
+  "D_merge": {
+    "net1_val_acc": 0.9375,
+    "net2_val_acc": 0.9375,
+    "naive_merge_val_acc": 0.5625,
+    "aligned_merge_val_acc": 0.9375,
+    "best_permutation": [
+      1,
+      0,
+      2
+    ],
+    "align_cost": 12.0
+  },
+  "E_tabular_before": {
+    "sizes": [
+      6,
+      8,
+      1
+    ],
+    "train_acc": 0.5,
+    "val_acc": 0.5
+  },
+  "E_tabular_sparse_repair_budget1200": {
+    "evaluations_used": 1093,
+    "budget": 1200,
+    "weights_edited": 64,
+    "total_params": 65,
+    "templates_proposed": 185,
+    "train_mse": 0.000818,
+    "train_acc": 1.0,
+    "val_acc": 0.9975
+  },
+  "E_tabular_random_mutation_budget1200": {
+    "evaluations_used": 1200,
+    "train_mse": 0.103624,
+    "train_acc": 0.875,
+    "val_acc": 0.8575
+  },
+  "F_merge_hidden16": {
+    "sizes": [
+      6,
+      16,
+      1
+    ],
+    "net_val_acc": 0.9975,
+    "twin_val_acc": 0.9975,
+    "naive_merge_val_acc": 0.9,
+    "aligned_merge_val_acc": 0.9975,
+    "align_cost": 0.0,
+    "aligned_merge_max_output_diff_vs_net": 0.0
+  }
+}
